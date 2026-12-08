@@ -63,18 +63,18 @@ const About = () => {
                 <FaCode className="text-xl" />
               </div>
               <h3 className="font-heading font-bold text-2xl text-white mb-4">
-                Frontend Developer & Computer Science Graduate
+                Full Stack Developer & Computer Science Graduate
               </h3>
               <p className="text-slate-300 leading-relaxed text-base mb-4">
-                Hello! I'm <span className="text-white font-semibold">Sheikh Rubaeid Sanjid</span>, an energetic frontend engineer with practical agency experience developing production-grade web applications and Shopify digital storefronts at <span className="text-cyan-400 font-semibold">Softvence IT</span>.
+                Hello! I'm <span className="text-white font-semibold">Sheikh Rubaeid Sanjid</span>, an energetic full stack engineer with practical agency experience developing production-grade web applications and Shopify digital storefronts at <span className="text-cyan-400 font-semibold">Softvence IT</span>.
               </p>
               <p className="text-slate-400 leading-relaxed text-sm sm:text-base">
-                Passionate about frontend architectures, clean UI/UX implementation, and continuous learning. I specialize in turning complex specifications into seamless, accessible, and high-performance digital products.
+                Passionate about full stack architectures, clean UI/UX implementation, and continuous learning. I specialize in turning complex specifications into seamless, accessible, and high-performance digital products.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-2 mt-6 pt-6 border-t border-white/[0.06]">
-              {["Frontend Architecture", "Shopify CMS", "React.js & Next.js", "REST APIs", "Clean UI/UX"].map(
+              {["Full Stack Architecture", "Shopify CMS", "React.js & Next.js", "REST APIs", "Clean UI/UX"].map(
                 (tag, index) => (
                   <span
                     key={index}
@@ -107,7 +107,7 @@ const About = () => {
                   CGPA: 3.60 / 4.00
                 </span>
                 <span className="px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 text-xs font-semibold">
-                  MSc Data Science (In Progress)
+                  MSc Data Science (Ongoing)
                 </span>
               </div>
               <h3 className="font-heading font-bold text-xl sm:text-2xl text-white mt-3 mb-2">
@@ -132,7 +132,7 @@ const About = () => {
                 <FaAward /> Dean's Award Honor
               </span>
               <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-slate-300">
-                Graduated Jan 2026
+                Graduated Feb 2026
               </span>
             </div>
           </motion.div>

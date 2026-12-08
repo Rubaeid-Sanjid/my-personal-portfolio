@@ -55,10 +55,10 @@ const Banner = () => {
                 <span className="text-cyan-400 font-mono underline decoration-cyan-500/40 decoration-wavy">
                   <Typewriter
                     words={[
-                      "Frontend Developer",
-                      "React.js Specialist",
-                      "Shopify CMS Developer",
                       "MERN Stack Developer",
+                      "Shopify CMS Specialist",
+                      "React.js Developer",
+                      "Frontend Developer",
                     ]}
                     loop={0}
                     cursor
@@ -79,7 +79,7 @@ const Banner = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-base sm:text-lg text-slate-300/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
             >
-              Computer Science graduate & Frontend Developer experienced in building responsive, production-grade web applications using{" "}
+              Computer Science graduate & Full Stack Developer experienced in building responsive, production-grade web applications using{" "}
               <span className="text-white font-medium border-b border-cyan-400/40">
                 React.js, Next.js, Shopify (CMS), Tailwind CSS, Node.js, and MongoDB
               </span>

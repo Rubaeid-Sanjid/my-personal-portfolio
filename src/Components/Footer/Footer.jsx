@@ -82,7 +82,7 @@ const Footer = () => {
             </span>
           </a>
           <p className="text-xs sm:text-sm text-slate-400 max-w-md mx-auto">
-            Frontend Developer & CSE Graduate crafting clean, scalable, and high-performance digital products.
+            Full Stack Developer & CSE Graduate crafting clean, scalable, and high-performance digital products.
           </p>
         </div>
 
